@@ -1,0 +1,15 @@
+server:
+  port: 5005
+
+spring:
+  application:
+    name: booking-service
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  datasource:
+    url: jdbc:mysql://localhost:3306/booking_db
+    username: root
+    password: $connecttodb69
+    driver-class-name: com.mysql.cj.jdbc.Driver
